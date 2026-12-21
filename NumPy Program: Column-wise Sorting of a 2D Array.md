@@ -20,7 +20,8 @@ print("sorted array\n",np.sort(array,axis=0))
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="542" height="383" alt="Screenshot 2026-12-21 094637" src="https://github.com/user-attachments/assets/0544bf9f-ef61-4fd4-8de6-b23494363d3f" />
+
 
 ## Result
 Successfully wrote a NumPy program that sorts the elements in each column of a given 2D array in ascending order.
